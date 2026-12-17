@@ -43,7 +43,7 @@
   <text x="52" y="200" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Designing decoupled APIs, event-driven backends,</text>
   <text x="52" y="222" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14">containerized workloads &amp; automated quality pipelines.</text>
 
-  <text x="36" y="256" fill="#9da7b3" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" letter-spacing="0.6">CLASS OF 2027 · NETWORKS TA (SINCE 2026-2)</text>
+  <text x="36" y="256" fill="#9da7b3" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" letter-spacing="0.6">API DESIGN · CLOUD-NATIVE INFRASTRUCTURE · OBSERVABILITY</text>
 
   <!-- Bracketed Monochrome Vignette (echoing B&W avatar contrast across both modes) -->
   <rect x="658" y="172" width="198" height="94" fill="#05070a" stroke="#21262d" stroke-width="1"/>

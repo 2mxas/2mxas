@@ -13,21 +13,11 @@
 
 <div align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-01-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-01-light.svg" />
-    <img src="./assets/sec-01-dark.svg" alt="01 // About" width="880" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+    <img src="./assets/about-dark.svg" alt="01 // About — Senior-year Systems and Computing Engineering student at Universidad de los Andes focusing on modular backend services, cloud infrastructure, automated testing, and ADRs" width="880" />
   </picture>
-</div>
-
-**Backend & Cloud focus — modular APIs, containerized workloads, and automated test pipelines.**
-
-Senior-year Systems & Computing Engineering student at **Universidad de los Andes** (*Class of 2027*), with graduate coursework in Cloud-Native Systems, API Design, and Non-Monolithic Architectures.
-
-Undergraduate **Teaching Assistant** for *Computer Networks & Communication Services* (since `2026-2`), guiding students on TCP/IP protocols and university lab infrastructure (routers & switches). I work through **clean architecture**, automated testing, and written **ADRs**.
-
-<br />
-
-<div align="left">
+  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" />
@@ -68,8 +58,9 @@ Undergraduate **Teaching Assistant** for *Computer Networks & Communication Serv
   <summary>Plain-text profile index (accessibility &amp; search)</summary>
 
 **Tomás Hernández Faura** (`2mxas`) — Backend Architecture · Cloud Infrastructure · Distributed Systems  
-Universidad de los Andes · Systems & Computing Engineering (Class of 2027) · Bogotá, Colombia (`UTC-05`)  
-LinkedIn: https://www.linkedin.com/in/thernandezf/ · Email: `t.hernandez11@uniandes.edu.co`
+Universidad de los Andes · Systems & Computing Engineering · Bogotá, Colombia (`UTC-05`)  
+LinkedIn: https://www.linkedin.com/in/thernandezf/ · Email: `t.hernandez11@uniandes.edu.co`  
+How I build: Hexagonal & modular architecture, automated test suites, observability, and written ADRs.
 
 **Engineering Focus & Current Work**
 - **Backend & APIs:** Modular & hexagonal architectures, idempotency, cursor pagination, JWT/OAuth & access control

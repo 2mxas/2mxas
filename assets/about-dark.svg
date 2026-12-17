@@ -1,0 +1,33 @@
+<svg width="880" height="194" viewBox="0 0 880 194" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="879" height="193" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="39" fill="#12171f"/>
+  <line x1="0" y1="40" x2="880" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="640" y1="40" x2="640" y2="194" stroke="#21262d" stroke-width="1"/>
+  <path d="M 636,40 L 644,40 M 640,36 L 640,44" stroke="#6e7681" stroke-width="1"/>
+
+  <rect x="24" y="17" width="6" height="6" fill="#ff5a1f"/>
+  <text x="38" y="24.5" fill="#f0f6fc" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">01 // ABOUT</text>
+  <text x="856" y="24.5" text-anchor="end" fill="#9da7b3" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" letter-spacing="0.6">ENGINEERING OVERVIEW</text>
+
+  <!-- Left Editorial Bio Column (aligned to hero x=640 rail) -->
+  <text x="24" y="70" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15.5" font-weight="700">Modular backend services, cloud infrastructure &amp; testable APIs.</text>
+
+  <text x="24" y="99" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Senior-year Systems &amp; Computing Engineering student at Universidad de los Andes,</text>
+  <text x="24" y="118" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">with graduate coursework in Cloud-Native Systems &amp; Non-Monolithic Architectures.</text>
+
+  <text x="24" y="147" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Building decoupled domain models, resilient data workflows, observability</text>
+  <text x="24" y="166" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">and automated quality gates backed by documented architectural trade-offs.</text>
+
+  <!-- Right Workflow Column -->
+  <circle cx="667" cy="66" r="3" fill="#ff5a1f"/>
+  <text x="678" y="70" fill="#f0f6fc" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">HOW I BUILD</text>
+
+  <text x="664" y="103" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700">01</text>
+  <text x="690" y="103" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Hexagonal &amp; Modular</text>
+
+  <text x="664" y="133" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700">02</text>
+  <text x="690" y="133" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Automated Test Suites</text>
+
+  <text x="664" y="163" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700">03</text>
+  <text x="690" y="163" fill="#b8c1cc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5">Written ADRs &amp; CI</text>
+</svg>

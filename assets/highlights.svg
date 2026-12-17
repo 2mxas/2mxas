@@ -1,0 +1,27 @@
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left Card -->
+  <rect x="1" y="1" width="440" height="188" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="24" y="32" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">CURRENT PROFILE</text>
+  <line x1="24" y1="44" x2="416" y2="44" stroke="#21262d" stroke-width="1"/>
+
+  <text x="24" y="70" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Teaching Assistant · Computer Networks</text>
+  <text x="24" y="88" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Uniandes · TCP/IP, lab infrastructure (routers &amp; switches)</text>
+
+  <text x="24" y="118" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Graduate Coursework (M.Sc. Software Eng.)</text>
+  <text x="24" y="136" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Cloud-Native Apps, API Design, Non-Monolithic Systems</text>
+
+  <text x="24" y="168" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Languages: ES (Native) · EN C1 (IELTS) · FR B1 (DELF)</text>
+
+  <!-- Right Card -->
+  <rect x="459" y="1" width="440" height="188" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="482" y="32" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">2026–2027 ROADMAP</text>
+  <line x1="482" y1="44" x2="874" y2="44" stroke="#21262d" stroke-width="1"/>
+
+  <text x="482" y="70" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Public Backend &amp; Cloud Portfolio</text>
+  <text x="482" y="88" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">End-to-end projects with tests, Docker &amp; AWS/GCP deploys</text>
+
+  <text x="482" y="118" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Algorithms &amp; System Design</text>
+  <text x="482" y="136" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Consistent problem-solving &amp; production engineering</text>
+
+  <text x="482" y="168" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Senior Thesis: AI Applied to Software Development</text>
+</svg>

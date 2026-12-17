@@ -1,0 +1,47 @@
+<svg width="880" height="284" viewBox="0 0 880 284" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="879" height="283" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <!-- Section Title Header Bar -->
+  <rect x="1" y="1" width="878" height="39" fill="#12171f"/>
+  <line x1="0" y1="40" x2="880" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="440" y1="0" x2="440" y2="284" stroke="#21262d" stroke-width="1"/>
+  <line x1="0" y1="121" x2="880" y2="121" stroke="#21262d" stroke-width="1"/>
+  <line x1="0" y1="202" x2="880" y2="202" stroke="#21262d" stroke-width="1"/>
+
+  <rect x="24" y="17" width="5.5" height="5.5" fill="#ff5a1f"/>
+  <text x="38" y="24" fill="#f0f6fc" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">02 // ENGINEERING FOCUS</text>
+
+  <rect x="464" y="17" width="5.5" height="5.5" fill="#f0f6fc"/>
+  <text x="478" y="24" fill="#f0f6fc" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.2">CURRENTLY WORKING ON</text>
+
+  <!-- Row 1 -->
+  <text x="24" y="66" fill="#484f58" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">01</text>
+  <text x="50" y="66" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Backend &amp; APIs</text>
+  <text x="50" y="88" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Modular and hexagonal architectures, idempotency,</text>
+  <text x="50" y="106" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">cursor pagination, JWT/OAuth &amp; access control.</text>
+
+  <text x="464" y="66" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">01</text>
+  <text x="490" y="66" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Standalone Projects</text>
+  <text x="490" y="88" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Building end-to-end backend &amp; cloud repositories</text>
+  <text x="490" y="106" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">from scratch with automated tests &amp; live deployments.</text>
+
+  <!-- Row 2 -->
+  <text x="24" y="147" fill="#484f58" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">02</text>
+  <text x="50" y="147" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Cloud &amp; Infrastructure</text>
+  <text x="50" y="169" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Multi-stage containers, Kubernetes manifests,</text>
+  <text x="50" y="187" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">AWS/GCP managed services &amp; CI/CD automation.</text>
+
+  <text x="464" y="147" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">02</text>
+  <text x="490" y="147" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Senior Thesis</text>
+  <text x="490" y="169" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Researching AI applied to Software Development.</text>
+
+  <!-- Row 3 -->
+  <text x="24" y="228" fill="#484f58" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">03</text>
+  <text x="50" y="228" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Quality &amp; Observability</text>
+  <text x="50" y="250" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Unit &amp; API testing, load testing (k6), static</text>
+  <text x="50" y="268" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">analysis &amp; distributed tracing (OpenTelemetry).</text>
+
+  <text x="464" y="228" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="11" font-weight="700">03</text>
+  <text x="490" y="228" fill="#f0f6fc" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="700">Core Fundamentals</text>
+  <text x="490" y="250" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">Consistent practice in algorithms, data structures</text>
+  <text x="490" y="268" fill="#9198a1" font-family="'Liberation Sans', 'Noto Sans', 'Carlito', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13">&amp; Linux environments.</text>
+</svg>

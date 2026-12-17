@@ -1,7 +1,6 @@
 <div align="left">
-  <p><code>2MXAS</code> · <code>BOGOTÁ, CO</code> · <code>UNIANDES</code></p>
-  <h1>Tomás Hernández Faura</h1>
-  <p><code>BACKEND</code> · <code>CLOUD INFRASTRUCTURE</code> · <code>DISTRIBUTED SYSTEMS</code></p>
+  <img src="./assets/hero.svg" alt="Tomás Hernández Faura — Backend Architecture, Cloud Infrastructure & Distributed Systems" width="880" />
+  <br /><br />
   <p>
     <a href="https://www.linkedin.com/in/thernandezf/">
       <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -12,7 +11,7 @@
   </p>
 </div>
 
----
+<br />
 
 ### `01 // ABOUT`
 
@@ -20,27 +19,15 @@ Senior-year **Systems and Computing Engineering** student at **Universidad de lo
 
 Currently serving as an undergraduate **Teaching Assistant** for *Computer Networks & Communication Services*, supporting students on TCP/IP fundamentals, communication protocols, and hands-on lab infrastructure with routers and switches.
 
----
+<br />
 
-### `02 // FOCUS & CURRENT WORK`
+<img src="./assets/focus.svg" alt="02 // Engineering Focus and Currently Working On" width="880" />
 
-| Engineering Focus | Currently Working On |
-| :--- | :--- |
-| **Backend & APIs** — Modular and hexagonal architectures, idempotency, cursor pagination, JWT/OAuth & access control | **Standalone Projects** — Building end-to-end backend & cloud repositories from scratch with automated tests and live deployments |
-| **Cloud & Infrastructure** — Multi-stage containers, Kubernetes manifests, AWS/GCP managed services & CI/CD automation | **Senior Thesis** — Researching **AI applied to Software Development** |
-| **Quality & Observability** — Unit/API testing, load testing (`k6`), static analysis & distributed tracing (`OpenTelemetry`) | **Core Fundamentals** — Consistent practice in algorithms, data structures & Linux environments |
+<br /><br />
 
----
+<img src="./assets/systems.svg" alt="03 // Selected Academic Systems" width="880" />
 
-### `03 // SELECTED ACADEMIC SYSTEMS`
-
-| System | Architecture & Stack | Engineering Work |
-| :--- | :--- | :--- |
-| **Cloud-Native Traveler Shipping Platform** | Microservices & serverless on AWS (`Python`, `FastAPI`, `PostgreSQL`, `EKS`, `Lambda`, `DynamoDB`) | Built independent user and rating services decoupling domain logic from persistence, with unit test suites, Kubernetes manifests, network isolation policies & CI checks |
-| **Credit Origination & Management System** | Modular API & event-driven platform (`TypeScript`, `NestJS`, `PostgreSQL`, `OpenTelemetry`, `Jaeger`) | Implemented loan simulation workflows with keyset pagination, idempotency & object-level access controls; defined signed async webhook contracts and distributed request tracing |
-| **Academic Assistant Tracking Platform** | Cloud backend & async reporting (`Go`, `Gin`, `PostgreSQL`, `GCP Cloud Run`, `Cloud Pub/Sub`, `k6`) | Built core Go domain, repository & service layers, lightweight multi-stage Docker images, asynchronous PDF reporting via Pub/Sub and `k6` cold-start/autoscaling tests |
-
----
+<br /><br />
 
 ### `04 // TECH STACK`
 

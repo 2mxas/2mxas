@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:161b22%2C100:21262d&height=130&section=header&text=Tom%C3%A1s%20Hern%C3%A1ndez%20Faura&fontSize=34&fontColor=f0f6fc&fontAlignY=42&animation=fadeIn" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:eaeef2%2C100:d0d7de&height=130&section=header&text=Tom%C3%A1s%20Hern%C3%A1ndez%20Faura&fontSize=34&fontColor=1f2328&fontAlignY=42&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22%2C100:21262d&height=130&section=header&text=Tom%C3%A1s%20Hern%C3%A1ndez%20Faura&fontSize=34&fontColor=f0f6fc&fontAlignY=42&animation=fadeIn" width="100%" alt="Tomás Hernández Faura" />
-  </picture>
+  <h1>Tomás Hernández Faura</h1>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1400&color=8B949E&center=true&vCenter=true&width=650&height=32&lines=Systems+%26+Computing+Engineering+%40+Uniandes;Backend+Architecture+%C2%B7+Cloud+%C2%B7+Distributed+Systems" />
@@ -73,15 +69,5 @@ Currently focused on:
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=2mxas&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=f0f6fc&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=2mxas&hide_border=true&background=ffffff&ring=0969da&fire=0969da&currStreakLabel=1f2328&sideLabels=424a53&currStreakNum=1f2328&sideNums=1f2328&dates=57606a" />
     <img src="https://streak-stats.demolab.com?user=2mxas&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=f0f6fc&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" height="165" alt="GitHub Streak Stats for 2mxas" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:21262d%2C100:161b22&height=70&section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:d0d7de%2C100:eaeef2&height=70&section=footer" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d%2C100:161b22&height=70&section=footer" width="100%" alt="" />
   </picture>
 </div>

@@ -1,6 +1,0 @@
-<svg width="880" height="38" viewBox="0 0 880 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="879" height="37" fill="#12171f" stroke="#30363d" stroke-width="1"/>
-  <text x="24" y="23.5" fill="#ff5a1f" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700">&gt;</text>
-  <text x="40" y="23.5" fill="#f0f6fc" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">EOF // TOMÁS HERNÁNDEZ FAURA</text>
-  <text x="856" y="23.5" text-anchor="end" fill="#9da7b3" font-family="'Liberation Mono', 'DejaVu Sans Mono', 'SFMono-Regular', Menlo, Consolas, ui-monospace, monospace" font-size="12" letter-spacing="0.6">CLEAN ARCHITECTURE · TESTS · WRITTEN ADRS</text>
-</svg>

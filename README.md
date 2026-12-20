@@ -8,11 +8,11 @@
   </picture>
 
   <p>
-    <a href="https://www.linkedin.com/in/thernandezf/">
+    <a href="https://www.linkedin.com/in/thernandezfaura/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:t.hernandez11@uniandes.edu.co">
-      <img src="https://img.shields.io/badge/Email-t.hernandez11%40uniandes.edu.co-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <a href="mailto:thernandezfaura@gmail.com">
+      <img src="https://img.shields.io/badge/Email-thernandezfaura%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 </div>
